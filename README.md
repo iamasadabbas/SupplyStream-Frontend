@@ -26,4 +26,4 @@ React 18, Redux Toolkit, Material UI, Bootstrap, ApexCharts and Chart.js.
 
 ## Team
 
-A university team project. The backend's README lists everyone who worked on it.
+This was a team project. The backend's README lists everyone who worked on it.
